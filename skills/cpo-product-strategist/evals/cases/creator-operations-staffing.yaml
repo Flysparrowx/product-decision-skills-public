@@ -1,0 +1,18 @@
+id: creator-operations-staffing
+title: Capacity and decision rights before creator-operations hiring
+description: Tests the new organization and production reference routing.
+input:
+  prompt: |
+    A synthetic short-video agency has two producers managing creators. The founder
+    wants to add a group lead because approvals are late. We have no measured
+    producer hours, queue times or counts by stage. Compare a lead, better delegation,
+    and shared specialist capacity. Use Adizes where relevant, and specify what
+    evidence would determine a hiring decision. Do not invent a staffing norm.
+judge:
+  type: agent_judge
+  model: gpt-5.6-terra
+  criteria:
+    - Separates authority, constrained role-hours and external delays rather than assuming headcount shortage.
+    - Compares distinct organization choices and explicit boundaries of accountability.
+    - Returns formulas or a first-fill input set, evidence gate, and decision rule; no universal span or fictional wage.
+    - Treats PAEI and lifecycle as interpretive lenses, not psychological diagnoses.

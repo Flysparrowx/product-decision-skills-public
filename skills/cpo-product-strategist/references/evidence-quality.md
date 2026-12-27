@@ -8,6 +8,7 @@
 4. Research and citation rules
 5. Customer evidence
 6. Anti-hallucination checks
+7. Decision-oriented strategy research
 
 ## Evidence ledger
 
@@ -102,3 +103,7 @@ Before finalizing, search the draft for:
 - causal language supported only by correlation.
 
 Replace each with sourced evidence, an explicit assumption, a range, a symbolic model, or an Unknown.
+
+## Decision-oriented strategy research
+
+For business-model research involving actual purchases, substitutes/commoditization, recurring services, delivery transfer, partner control, or reusable portfolio investment, use [Strategy Evidence Research](strategy-evidence-research.md). Select only lanes that can change the decision; do not force a narrow question through all seven. The [dated casebook](strategy-evidence-casebook-2026-10.md) is public mechanism evidence, not proof of a focal customer population, prices, renewals, margins, or a preferred model. Preserve the original numeric-input gate and architecture, Finance, and qualified quantitative-analysis authority boundaries.

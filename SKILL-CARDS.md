@@ -6,7 +6,7 @@
 
 ### CPO Product Strategist
 
-**Решите, что развивать, для кого и зачем.** Сравните варианты продукта, бизнес-модели или стратегии через клиентскую ценность, экономику и доказательства. Дайте вопрос, факты и ограничения; получите записку с компромиссами, рекомендацией и следующей проверкой. Для основателей и продуктовых руководителей, которым нужно выбрать направление, а не собрать список советов.
+**Решите, что развивать, для кого и зачем.** Сравните варианты продукта, бизнес-модели, стратегии и оргструктуры через клиентскую ценность, экономику и доказательства. Дайте вопрос, факты и ограничения; получите записку с компромиссами, рекомендацией и следующей проверкой. Для основателей и продуктовых руководителей, которым нужно выбрать направление, а не собрать список советов.
 
 Вызов: `$cpo-product-strategist` · [Полный навык](skills/cpo-product-strategist/SKILL.md)
 
@@ -26,7 +26,7 @@
 
 ### CPO Product Strategist
 
-**Decide what to build, who it serves and why.** Compare product, business-model or strategy options through customer value, economics and evidence. Bring a question, facts and constraints; get a decision brief with trade-offs, a recommendation and the next evidence check. For founders and product leaders choosing a direction, beyond a list of general tips.
+**Decide what to build, who it serves and why.** Compare product, business-model, strategy or organization-design options through customer value, economics and evidence. Bring a question, facts and constraints; get a decision brief with trade-offs, a recommendation and the next evidence check. For founders and product leaders choosing a direction, beyond a list of general tips.
 
 Invoke: `$cpo-product-strategist` · [Full skill](skills/cpo-product-strategist/SKILL.md)
 

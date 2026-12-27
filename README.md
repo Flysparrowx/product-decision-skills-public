@@ -4,9 +4,11 @@
 
 **Understand your customers. Analyze your business. Make better decisions.**
 
+**v0.2.0 — December 27, 2026:** [Download ZIP](https://raw.githubusercontent.com/Flysparrowx/product-decision-skills-public/main/dist/product-decision-skills-v0.2.0.zip) · [What changed / Что нового](CHANGELOG.md).
+
 Three independent, open-source AI Agent Skills for product leaders, founders and consultants:
 
-- **[CPO Product Strategist](skills/cpo-product-strategist/SKILL.md)** — compare product strategies, business models and economics; turn evidence into a decision brief.
+- **[CPO Product Strategist](skills/cpo-product-strategist/SKILL.md)** — compare product strategies, business models, organization design, creator operations and economics; turn evidence into a decision brief.
 - **[Data Visualization & BI](skills/data-visualization-bi/SKILL.md)** — turn supplied data into readable charts and dashboard specifications; includes a local SVG renderer.
 - **[Microgroup Context Intelligence](skills/microgroup-context-intelligence/SKILL.md)** — understand a specific audience's practices, language and trust; return sourced observations, hypotheses and research gaps.
 
@@ -54,11 +56,11 @@ Each skill also works independently. CPO interprets the business decision; BI ha
 
 These are collaboration instructions. Automatic selection and companion invocation depend on your host; installing the folders does not guarantee automatic orchestration.
 
-Three fresh Codex CLI scenarios checked an explicitly selected CPO using both companions for a relevant task, avoiding companions for a narrow task, and providing a useful fallback when they were absent. The outputs and supplied chart values passed independent review. These are bounded checks in one host configuration, not a guarantee for every prompt or a demonstration of separate agent processes. Runtime activation in Claude Code and Cursor was not tested; only their installed files were verified.
+Three fresh Codex CLI scenarios checked an explicitly selected CPO using both companions for a relevant task, avoiding companions for a narrow task, and providing a useful fallback when they were absent. The outputs and supplied chart values passed independent review. These are historical v0.1.0 checks in one host configuration, not a guarantee for every prompt or a demonstration of separate agent processes. Runtime activation in Claude Code and Cursor was not tested; only their installed files were verified.
 
 ## Install one skill or all three
 
-The [Vercel Skills CLI](https://github.com/vercel-labs/skills) discovered all three skills and installed each separately and together in isolated Codex projects. All-three project installations were also verified for Claude Code and Cursor. Verified on macOS with **Skills CLI 1.7.2 on 2026-10-14**: complete skill files matched the repository byte for byte; the installed chart renderer and research validator were checked separately.
+The [Vercel Skills CLI](https://github.com/vercel-labs/skills) discovered all three skills and installed each separately and together in isolated Codex projects. All-three project installations were also verified for Claude Code and Cursor. Historically verified for v0.1.0 on macOS with **Skills CLI 1.7.2 on 2026-10-14**: complete skill files matched the repository byte for byte; the installed chart renderer and research validator were checked separately.
 
 List available skills without installing:
 
@@ -93,11 +95,11 @@ DISABLE_TELEMETRY=1 npx skills add \
 
 Use the [quick-install command](#quick-install) for all three. For Claude Code or Cursor, replace `--agent codex` with `--agent claude-code` or `--agent cursor`; their complete project installations were tested on macOS. Other platforms and agents were not tested. The command examples use a POSIX shell. Review existing skill folders before installing. `DISABLE_TELEMETRY=1` disables the CLI's anonymous usage telemetry.
 
-These commands fetch the repository's default branch, which can change. They do not install the frozen v0.1.0 ZIP. Installation checks confirm files and local tools, not automatic skill activation in every host.
+These commands fetch the repository's default branch, which can change. They do not install a specific versioned ZIP. Installation checks confirm files and local tools, not automatic skill activation in every host.
 
-### Alternative: download the v0.1.0 ZIP
+### Alternative: download the v0.2.0 ZIP
 
-Download the [published v0.1.0 package](https://github.com/Flysparrowx/product-decision-skills-public/releases/download/v0.1.0/product-decision-skills-v0.1.0.zip), unzip it, and open a terminal in the extracted root:
+Download the [versioned v0.2.0 package](https://raw.githubusercontent.com/Flysparrowx/product-decision-skills-public/main/dist/product-decision-skills-v0.2.0.zip), unzip it, and open a terminal in the extracted root:
 
 ```sh
 project="$PWD/example project"
@@ -107,7 +109,7 @@ cp -R skills/cpo-product-strategist \
   skills/microgroup-context-intelligence "$project/.agents/skills/"
 ```
 
-Change `project` to your own project path. For one skill, keep only its source folder in `cp -R`. The package includes `SHA256SUMS`. The published release and ZIP retain their original files and documentation; README improvements on `main` do not change that archive.
+Change `project` to your own project path. For one skill, keep only its source folder in `cp -R`. The package includes `SHA256SUMS`. The versioned ZIP includes the changelog and embedded checksum manifest. The historical v0.1.0 release and ZIP remain unchanged.
 
 ## Try a skill
 
@@ -153,4 +155,4 @@ Created by **Ksenia Vorobeva** for product leaders, entrepreneurs and consultant
 
 Her contributions are licensed under [Apache-2.0](LICENSE). The Strategy Red-Team adaptation retains its [MIT terms and copyright notice](THIRD-PARTY-NOTICES.txt). See [attribution](ATTRIBUTION.md) and the [publication notice](PUBLICATION-NOTICE.md) for provenance and its limits.
 
-[Published release v0.1.0](https://github.com/Flysparrowx/product-decision-skills-public/releases/tag/v0.1.0). Documentation on the default branch may be newer than the immutable release package. A local rebuild from newer files is a development snapshot, not a recreation of the published ZIP.
+[Historical release v0.1.0](https://github.com/Flysparrowx/product-decision-skills-public/releases/tag/v0.1.0). The current v0.2.0 ZIP is distributed from the public repository. A local rebuild from newer files is a development snapshot, not a recreation of a previously published archive.

@@ -53,6 +53,9 @@ cases:
     - evals/cases/quant-pnl-operating-cadence.yaml
     - evals/cases/quant-capacity-investment-choice.yaml
     - evals/cases/quant-product-resource-potential-shadow-pnl.yaml
+    - evals/cases/creator-operations-staffing.yaml
+    - evals/cases/creator-operations-model-compare.yaml
+    - evals/cases/strategy-evidence-recurrence.yaml
   defaults:
     timeout_seconds: 300
     max_turns: 6

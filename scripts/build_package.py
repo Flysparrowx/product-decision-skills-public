@@ -1,6 +1,6 @@
 """Build a local snapshot ZIP from an explicit allowlist using only the standard library.
 
-A rebuilt snapshot is not the immutable published v0.1.0 asset."""
+A rebuilt snapshot is not the previously published versioned asset."""
 from pathlib import Path
 import hashlib
 import re
@@ -8,7 +8,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ('cpo-product-strategist', 'data-visualization-bi', 'microgroup-context-intelligence')
-FILES = ('README.md', 'README.ru.md', 'README.en.md', 'SKILL-CARDS.md', 'PUBLICATION-NOTICE.md', 'ATTRIBUTION.md', 'LICENSE', 'THIRD-PARTY-NOTICES.txt', 'scripts/build_package.py')
+FILES = ('README.md', 'README.ru.md', 'README.en.md', 'CHANGELOG.md', 'SKILL-CARDS.md', 'PUBLICATION-NOTICE.md', 'ATTRIBUTION.md', 'LICENSE', 'THIRD-PARTY-NOTICES.txt', 'scripts/build_package.py')
 DIRS = tuple('skills/' + name for name in SKILLS) + ('demos', 'examples')
 # Reject recognizable credentials and machine-specific locations, not ordinary methodological terminology.
 UNSAFE = re.compile(r'/(?:Users|home)/[^\s]+|/private/(?:tmp|var)/[^\s]+|[A-Z]:\\Users\\|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|\b(?:sk-(?:proj-)?[A-Za-z0-9_-]{20,}|gh[pousr]_[A-Za-z0-9]{20,}|AKIA[A-Z0-9]{16})\b|(?:api_key|password|access_token)\s*[:=]\s*[\"\'][^\"\'\s]{8,}', re.I)
@@ -56,11 +56,11 @@ def collect():
 def main():
     files = collect()
     manifest = ''.join(hashlib.sha256(data).hexdigest() + '  ' + name + '\n' for name, data in files.items()).encode()
-    output = ROOT / 'dist/product-decision-skills-v0.1.0.zip'
+    output = ROOT / 'dist/product-decision-skills-v0.2.0.zip'
     output.parent.mkdir(exist_ok=True)
     with zipfile.ZipFile(output, 'w', zipfile.ZIP_DEFLATED) as archive:
         for name, data in {**files, 'SHA256SUMS': manifest}.items():
-            info = zipfile.ZipInfo(name, (2026, 10, 13, 0, 0, 0))
+            info = zipfile.ZipInfo(name, (2026, 12, 27, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o100644 << 16
             archive.writestr(info, data)

@@ -1,3 +1,4 @@
-dist/
+dist/*
+!dist/product-decision-skills-v0.2.0.zip
 __pycache__/
 *.py[cod]

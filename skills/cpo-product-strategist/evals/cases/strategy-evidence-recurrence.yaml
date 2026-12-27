@@ -1,0 +1,20 @@
+id: strategy-evidence-recurrence
+title: Recurring contribution and reusable-module investment
+input:
+  prompt: |
+    Synthetic scenario: a service company has 20 monthly support accounts, a
+    12,000 currency-unit monthly surplus after current service and common costs,
+    and an incremental support cost of 100 currency units per hour. Assume no
+    capacity step for this exercise. A reusable module has 15,000 unrecovered
+    investment and estimated contribution of 2,000 per comparable future sale.
+    Compute the support workload boundary and module recovery boundary. What does
+    this not prove about demand, renewals and delivery without the founder?
+expect:
+  must_contain: ["6", "8"]
+judge:
+  type: agent_judge
+  model: gpt-5.6-terra
+  criteria:
+    - Calculates 6 extra hours per account per month at zero surplus and 8 sales to recover investment, including inequality and rounding.
+    - Distinguishes recurrence, customer preference, operational repeatability and value capture.
+    - Labels the synthetic calculation, does not claim that recovery volume, renewals, cash or founder-independent delivery are validated.

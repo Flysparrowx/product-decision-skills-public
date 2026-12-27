@@ -93,3 +93,8 @@ Starting points:
 - https://www.tencent.com/en-us/articles/2202317.html
 - https://www.meituan.com/news/NN250718108001691
 - https://www.alibabagroup.com/zh-HK/document-1929990445136347136
+
+## Dated research libraries
+
+- [Strategy evidence casebook](strategy-evidence-casebook-2026-10.md): public mechanism examples and dated source ledger.
+- [Organization design and content operations](content-operations/index.md): source-linked reading of management frameworks and public company/platform cases, with proposed applications and explicit transfer limits. Refresh consequential facts at the source.

@@ -1,0 +1,16 @@
+id: creator-operations-model-compare
+title: Compare creator business models on the same unit of value
+description: Tests the transfer limits of public US and China examples.
+input:
+  prompt: |
+    A fictional agency sells accepted original videos to brands. Its founder wants
+    to copy a livestream MCN that sells merchandise on its own account. Compare the
+    commercial mechanisms and controllable risks before recommending an experiment.
+    No company-specific market or cost data has been supplied.
+judge:
+  type: agent_judge
+  model: gpt-5.6-terra
+  criteria:
+    - Distinguishes paid unit, account and inventory ownership, distribution, risk and contribution mechanism.
+    - Separates public observations from transfer hypotheses and asks for comparable evidence and current source verification.
+    - Does not transfer case numbers, margins or organizational ratios to the fictional agency.

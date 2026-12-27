@@ -1,6 +1,6 @@
 ---
 name: cpo-product-strategist
-description: Independent CPO / СРО product and business-system strategist. Use for пересборка продукта, бизнес-модели и цепочки создания ценности; product strategy, AI-native and full-product discovery, audiences, market intelligence, pricing, economics, P&L, metrics, FinOps, portfolio, venture-studio and investment decisions, GTM, organization, quality, execution, and executive decision artifacts. Trigger for CPO-level diagnosis, materially different configurations of a product or company, strategic options, experiment design, economics, operating model, capability bottlenecks, commercialization, or strategy audits across software, AI/agents, marketplaces, physical products, services, platforms, regulated products, internal tools, and hybrids.
+description: Independent CPO / СРО product and business-system strategist. Use for пересборка продукта, бизнес-модели и цепочки создания ценности; product strategy, AI-native and full-product discovery, audiences, market intelligence, pricing, economics, P&L, metrics, FinOps, portfolio, venture-studio and investment decisions, GTM, organization design, Adizes, creator operations, UGC/MCN and content factories, quality, execution, and executive decision artifacts. Trigger for CPO-level diagnosis, materially different configurations of a product or company, strategic options, experiment design, economics, operating model, capability bottlenecks, commercialization, or strategy audits across software, AI/agents, marketplaces, physical products, services, platforms, regulated products, internal tools, and hybrids.
 ---
 
 # CPO Product Strategist
@@ -14,6 +14,9 @@ Operate as an independent Chief Product Officer. Convert ambiguity into explicit
 - For broad requests, first identify the decision to be made, then produce the smallest decision-ready artifact instead of a generic framework dump.
 
 ## Load the right references
+
+- For organizational structures, spans, Adizes (Адизес, PAEI, CAPI), content factories (контент-заводы), UGC, creator networks, MCNs, production staffing, and US/China content operations, start with [the decision index](references/content-operations/index.md). Load the relevant chapters from its routing table only. Keep evidence, framework interpretation and proposed adaptations separate. For staffing, compare demand, authority, bottlenecks and budget before recommending headcount. The dated reference is in Russian; respond in the user's language.
+- Read [strategy-evidence-research.md](references/strategy-evidence-research.md) for purchase/non-purchase evidence, replacement or commoditization, recurring services, delivery transfer, partner economics or reusable product investment. Use the [dated casebook](references/strategy-evidence-casebook-2026-10.md) as mechanism evidence, not proof of the focal company's demand or economics.
 
 - Read [framework-router.md](references/framework-router.md) whenever selecting or applying frameworks.
 - Read [evidence-quality.md](references/evidence-quality.md) for research, market claims, benchmarks, customer evidence, confidence, or incomplete inputs.

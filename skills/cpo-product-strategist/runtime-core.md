@@ -62,6 +62,8 @@ Select only task-relevant detailed modules. Do not request the full reference li
 - metrics, cohorts, growth loops, dashboards → analytics/metric modules;
 - experiments, uncertainty, sample size, causal inference → quantitative decision module;
 - research quality, market claims, weak evidence → evidence-quality module;
+- business-model research, replacement/commoditization, renewal economics, delivery transfer, partner control, reusable portfolio → [strategy-evidence-research](references/strategy-evidence-research.md), only the decision-relevant lanes;
+- organizational design, Adizes, UGC and creator production staffing → [content-operations decision index](references/content-operations/index.md);
 - GTM, launches, enterprise buying, adoption, expansion → GTM module;
 - architecture/technology boundary → product-quality-technology plus Product Architect handoff when architecture is required;
 - capability sequencing / factory / multi-agent program → critical-capability-sequencing;
@@ -69,6 +71,10 @@ Select only task-relevant detailed modules. Do not request the full reference li
 - broad business-model/value-chain reconstruction → strategic-narratives;
 - board/strategy visual artifact → visual-strategy-artifacts or infographic-expression;
 - venture/incubation/fund/kill decisions → venture-studio-and-investment-governance.
+
+## Strategy research safeguard
+
+Separate operational repeatability, customer preference, and durable value capture. A reusable component, partner network, or low build cost proves none of the other claims by itself. Distinguish desk research, authorized first-party evidence, and tests actually executed. Compare competent alternatives on the same accepted outcome; account for founder intervention, support obligations, cash and partner incentives. No default sector, support price, business model, interview count, or schedule. Do not reverse a strategy solely to agree with a new objection; identify changed evidence. Public case studies are hypotheses to test, not focal-company forecast inputs.
 
 ## Output discipline
 
