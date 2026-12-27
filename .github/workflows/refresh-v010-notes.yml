@@ -1,0 +1,45 @@
+name: Refresh v0.1.0 release notes with the v0.2.0 download
+on:
+  push:
+    branches: [release/update-v010-notes-for-v020]
+permissions:
+  contents: write
+jobs:
+  release-notes:
+    if: github.repository == 'Flysparrowx/product-decision-skills-public' && github.event.created && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify the two ZIPs and update the release description
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          endpoint='repos/Flysparrowx/product-decision-skills-public/releases/411710339'
+          gh api "$endpoint" > original.json
+          jq -e '.tag_name == "v0.1.0" and .updated_at == "2026-10-13T13:33:09Z" and any(.assets[]; .digest == "sha256:bd73895caba8816679fb9167035517de695f78917e790da749cdd7757f3a5fcf")' original.json
+          curl --fail --silent --show-error --location 'https://raw.githubusercontent.com/Flysparrowx/product-decision-skills-public/c43e489e5be55b280bf36363b2867b33aead0527/dist/product-decision-skills-v0.2.0.zip' -o v020.zip
+          echo '4d6163a9cb2a745be53b3dec52442c3cf7036cf7d2eaa4d3567760880c47e985  v020.zip' | sha256sum --check
+          cat > notes.md <<'END_RELEASE_NOTES'
+          ## [Download v0.2.0 / Скачать v0.2.0](https://raw.githubusercontent.com/Flysparrowx/product-decision-skills-public/c43e489e5be55b280bf36363b2867b33aead0527/dist/product-decision-skills-v0.2.0.zip)
+          
+          **27 December 2026 · [Changelog / Что изменилось](https://github.com/Flysparrowx/product-decision-skills-public/blob/c43e489e5be55b280bf36363b2867b33aead0527/CHANGELOG.md)**
+          
+          CPO Product Strategist now covers organization design, staffing and the economics of creator operations. The update adds 110 Russian-language reference cards, a seven-part research guide for business models and nine public case studies. Data Visualization & BI and Microgroup Context Intelligence are unchanged.
+          
+          В CPO добавили 110 карточек по оргдизайну, Адизесу и производству контента, разборы UGC и MCN в США и Китае, а также методику проверки бизнес-модели. Например, теперь можно разобрать, почему команда срывает сроки и когда стоит нанять продюсера или руководителя. BI и Microgroup остались без изменений.
+          
+          **Installation / Установка** — download the v0.2.0 ZIP above and follow [README](https://github.com/Flysparrowx/product-decision-skills-public/blob/c43e489e5be55b280bf36363b2867b33aead0527/README.md#install-one-skill-or-all-three) or [инструкции на русском](https://github.com/Flysparrowx/product-decision-skills-public/blob/c43e489e5be55b280bf36363b2867b33aead0527/README.ru.md). The tag and source archives below still refer to v0.1.0. Для обновления используйте ZIP v0.2.0 по ссылке выше. Тег и исходники внизу страницы относятся к v0.1.0.
+          
+          ---
+          
+          ## Product Decision Skills v0.1.0
+          
+          Three independent Agent Skills for product strategy, business intelligence and audience context. Includes bilingual installation guides, complete skill folders, synthetic examples and local tools.
+          
+          Install by downloading and extracting `product-decision-skills-v0.1.0.zip`; follow `README.md` or `README.en.md` to copy one or all folders into `.agents/skills`.
+          
+          Licensing: Ksenia Vorobeva contributions under Apache-2.0; the attributed Strategy Red-Team adaptation retains MIT terms and notice. See `ATTRIBUTION.md`, `PUBLICATION-NOTICE.md` and `THIRD-PARTY-NOTICES.txt`. Examples are synthetic; this release makes no claim of new evaluations or full regression.
+          END_RELEASE_NOTES
+          gh api --method PATCH "$endpoint" -F body=@notes.md --jq .html_url
