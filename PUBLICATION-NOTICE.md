@@ -1,6 +1,6 @@
-# Publication notice — v0.2.0
+# Publication notice — v0.2.1
 
-Product Decision Skills v0.2.0 updates the original public v0.1.0 collection. The public distribution is the allowlisted package in the [public repository](https://github.com/Flysparrowx/product-decision-skills-public), including the [versioned v0.2.0 ZIP](https://raw.githubusercontent.com/Flysparrowx/product-decision-skills-public/main/dist/product-decision-skills-v0.2.0.zip). The [original release](https://github.com/Flysparrowx/product-decision-skills-public/releases/tag/v0.1.0) is unchanged. The preparation repository remains private.
+Product Decision Skills v0.2.1 adds a starter workflow and company-archive decision intake using only synthetic examples; it contains no company archive or internal project records. The public distribution is the allowlisted package in the [public repository](https://github.com/Flysparrowx/product-decision-skills-public), including the [versioned v0.2.1 ZIP](https://raw.githubusercontent.com/Flysparrowx/product-decision-skills-public/main/dist/product-decision-skills-v0.2.1.zip). The [original release](https://github.com/Flysparrowx/product-decision-skills-public/releases/tag/v0.1.0) is unchanged. The preparation repository remains private.
 
 Copyright 2026 Ksenia Vorobeva. Her contributions are licensed under the [Apache License, Version 2.0](LICENSE), to the extent she holds the relevant rights. The strategy red-team material identified in [ATTRIBUTION.md](ATTRIBUTION.md) retains the upstream MIT terms and copyright notice in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). Apache-2.0 does not replace those terms or grant rights in other parties’ work.
 

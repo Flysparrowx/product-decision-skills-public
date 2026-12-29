@@ -2,7 +2,7 @@
 
 **Выбирайте, что развивать — с пониманием бизнеса, данных и людей.**
 
-**v0.2.0 от 27 декабря 2026:** [скачать ZIP](https://raw.githubusercontent.com/Flysparrowx/product-decision-skills-public/main/dist/product-decision-skills-v0.2.0.zip) · [что нового](CHANGELOG.md).
+**v0.2.1 от 29 декабря 2026:** [скачать ZIP](https://raw.githubusercontent.com/Flysparrowx/product-decision-skills-public/main/dist/product-decision-skills-v0.2.1.zip) · [что нового](CHANGELOG.md).
 
 Три независимых Agent Skills для основателей, продуктовых руководителей, аналитиков и исследователей. Они помогают превратить сложный вопрос в конкретный результат: сравнение стратегических вариантов, читаемый график или контекст аудитории, который меняет продуктовый выбор. Установите только нужный навык или все три.
 
@@ -106,6 +106,6 @@ python3 "$project/.agents/skills/microgroup-context-intelligence/scripts/validat
 
 ## Пакет и лицензии
 
-[Скачать пакет v0.2.0](https://raw.githubusercontent.com/Flysparrowx/product-decision-skills-public/main/dist/product-decision-skills-v0.2.0.zip). В него входят навыки, примеры, демонстрации, журнал изменений и `SHA256SUMS`. Локальная пересборка: `python3 scripts/build_package.py`. Она создаёт снимок текущих файлов, который после изменений main может отличаться от ранее опубликованного ZIP. Исторический релиз v0.1.0 и его ZIP не изменены.
+[Скачать пакет v0.2.1](https://raw.githubusercontent.com/Flysparrowx/product-decision-skills-public/main/dist/product-decision-skills-v0.2.1.zip). В него входят навыки, примеры, демонстрации, журнал изменений и `SHA256SUMS`. Локальная пересборка: `python3 scripts/build_package.py`. Она создаёт снимок текущих файлов, который после изменений main может отличаться от ранее опубликованного ZIP. Исторический релиз v0.1.0 и его ZIP не изменены.
 
 Авторские материалы Ксении Воробьевой — [Apache-2.0](LICENSE). Адаптация Strategy Red-Team сохраняет [условия и уведомление MIT](THIRD-PARTY-NOTICES.txt); подробности — в [атрибуции](ATTRIBUTION.md). Исторический релиз: [v0.1.0](https://github.com/Flysparrowx/product-decision-skills-public/releases/tag/v0.1.0) · [ZIP v0.1.0](https://github.com/Flysparrowx/product-decision-skills-public/releases/download/v0.1.0/product-decision-skills-v0.1.0.zip) · [условия публикации](PUBLICATION-NOTICE.md).

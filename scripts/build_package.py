@@ -56,11 +56,11 @@ def collect():
 def main():
     files = collect()
     manifest = ''.join(hashlib.sha256(data).hexdigest() + '  ' + name + '\n' for name, data in files.items()).encode()
-    output = ROOT / 'dist/product-decision-skills-v0.2.0.zip'
+    output = ROOT / 'dist/product-decision-skills-v0.2.1.zip'
     output.parent.mkdir(exist_ok=True)
     with zipfile.ZipFile(output, 'w', zipfile.ZIP_DEFLATED) as archive:
         for name, data in {**files, 'SHA256SUMS': manifest}.items():
-            info = zipfile.ZipInfo(name, (2026, 12, 27, 0, 0, 0))
+            info = zipfile.ZipInfo(name, (2026, 12, 29, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o100644 << 16
             archive.writestr(info, data)

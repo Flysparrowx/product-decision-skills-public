@@ -1,6 +1,6 @@
 # Product Decision Skills — by Ksenia Vorobeva
 
-**v0.2.0 — [ZIP](https://raw.githubusercontent.com/Flysparrowx/product-decision-skills-public/main/dist/product-decision-skills-v0.2.0.zip) · [Changelog](CHANGELOG.md).**
+**v0.2.1 — [ZIP](https://raw.githubusercontent.com/Flysparrowx/product-decision-skills-public/main/dist/product-decision-skills-v0.2.1.zip) · [Changelog](CHANGELOG.md).**
 
 The main English documentation is now [README.md](README.md). This file remains available for existing links.
 

@@ -1,5 +1,13 @@
 # Changelog / История изменений
 
+## v0.2.1 — 2026-12-29
+
+- **RU:** добавлен режим передачи контекста компании: разрешённые источники, журнал доказательств, текущие статусы, сопоставимость метрик и следующий шаг по решению. Добавлен синтетический сценарий проверки.
+- **EN:** adds bounded company-archive intake, evidence reconciliation, matched-cohort checks and a decision handoff. Includes a synthetic evaluation case; no model run is claimed. No company data is included.
+
+- **RU:** добавлен практикум для начинающего CPO на сквозном примере контент-завода: продукт, CJM, релиз AI, затраты по релизам, ритм разработки и выбор критериев для приоритизации.
+- **EN:** adds a first-time CPO starter playbook with a worked creator-operations journey, AI release gates, arithmetic for cost allocation, and a prioritization chooser. Adds a synthetic starter evaluation case.
+
 ## v0.2.0 — 2026-12-27
 
 ### Русский

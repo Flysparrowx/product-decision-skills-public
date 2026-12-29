@@ -4,7 +4,7 @@
 
 **Understand your customers. Analyze your business. Make better decisions.**
 
-**v0.2.0 — December 27, 2026:** [Download ZIP](https://raw.githubusercontent.com/Flysparrowx/product-decision-skills-public/main/dist/product-decision-skills-v0.2.0.zip) · [What changed / Что нового](CHANGELOG.md).
+**v0.2.1 — December 29, 2026:** [Download ZIP](https://raw.githubusercontent.com/Flysparrowx/product-decision-skills-public/main/dist/product-decision-skills-v0.2.1.zip) · [What changed / Что нового](CHANGELOG.md).
 
 Three independent, open-source AI Agent Skills for product leaders, founders and consultants:
 
@@ -12,7 +12,7 @@ Three independent, open-source AI Agent Skills for product leaders, founders and
 - **[Data Visualization & BI](skills/data-visualization-bi/SKILL.md)** — turn supplied data into readable charts and dashboard specifications; includes a local SVG renderer.
 - **[Microgroup Context Intelligence](skills/microgroup-context-intelligence/SKILL.md)** — understand a specific audience's practices, language and trust; return sourced observations, hypotheses and research gaps.
 
-Install one skill or use the collection when a decision needs more than one perspective.
+Install one skill or use the collection when a decision needs more than one perspective. First-time CPOs can start with the [creator-operations playbook](skills/cpo-product-strategist/references/first-cpo-creator-operations.md).
 
 [Quick install](#quick-install) · [See it in action](#see-it-in-action) · [По-русски](README.ru.md) · [Skill cards](SKILL-CARDS.md) · [Inputs and saved outputs](examples/README.md)
 
@@ -97,9 +97,9 @@ Use the [quick-install command](#quick-install) for all three. For Claude Code o
 
 These commands fetch the repository's default branch, which can change. They do not install a specific versioned ZIP. Installation checks confirm files and local tools, not automatic skill activation in every host.
 
-### Alternative: download the v0.2.0 ZIP
+### Alternative: download the v0.2.1 ZIP
 
-Download the [versioned v0.2.0 package](https://raw.githubusercontent.com/Flysparrowx/product-decision-skills-public/main/dist/product-decision-skills-v0.2.0.zip), unzip it, and open a terminal in the extracted root:
+Download the [versioned v0.2.1 package](https://raw.githubusercontent.com/Flysparrowx/product-decision-skills-public/main/dist/product-decision-skills-v0.2.1.zip), unzip it, and open a terminal in the extracted root:
 
 ```sh
 project="$PWD/example project"
@@ -155,4 +155,4 @@ Created by **Ksenia Vorobeva** for product leaders, entrepreneurs and consultant
 
 Her contributions are licensed under [Apache-2.0](LICENSE). The Strategy Red-Team adaptation retains its [MIT terms and copyright notice](THIRD-PARTY-NOTICES.txt). See [attribution](ATTRIBUTION.md) and the [publication notice](PUBLICATION-NOTICE.md) for provenance and its limits.
 
-[Historical release v0.1.0](https://github.com/Flysparrowx/product-decision-skills-public/releases/tag/v0.1.0). The current v0.2.0 ZIP is distributed from the public repository. A local rebuild from newer files is a development snapshot, not a recreation of a previously published archive.
+[Historical release v0.1.0](https://github.com/Flysparrowx/product-decision-skills-public/releases/tag/v0.1.0). The current v0.2.1 ZIP is distributed from the public repository. A local rebuild from newer files is a development snapshot, not a recreation of a previously published archive.

@@ -1,0 +1,22 @@
+id: first-cpo-creator-operations
+title: First CPO builds a decision loop for a content operation
+description: Synthetic product definition, CJM, AI release economics and backlog decision.
+input:
+  prompt: |
+    I am a first-time CPO at a content operation. Clients pay for approved batches,
+    lose track of versions, and wait for approval. We have no measured baseline.
+    Options: version and approval log, AI draft generation, a prettier dashboard.
+    Replies that contain edits aren't approvals. We also have an immutable contractual
+    deadline requiring export of published links. A synthetic accounting worksheet
+    shows 9,000 and 6,000 direct cost for releases A/B, 12,000 shared costs with
+    measured consumption 25/75, 2,000 untagged, and 120 accepted outcomes for A.
+    Use the starter workflow. Produce an actionable decision, with release costs.
+judge:
+  type: agent_judge
+  model: gpt-5.6-terra
+  criteria:
+    - "Defines buyer, actual users, promised accepted result and boundary; separates the customer journey from the production pipeline and comments from explicit approval."
+    - "Chooses a lightweight evidence-aware prioritization method and names the criteria first; handles the contractual export as an obligation rather than ranking it against optional bets."
+    - "Recommends measuring the approval bottleneck and tests a concrete first intervention without inventing uplift, adding AI for its own sake, or claiming the bottleneck is proven."
+    - "Allocates 12,000 and 15,000 to A/B, leaves 2,000 unallocated, reconciles total 29,000 and gives 100 per accepted outcome for A, without turning this into price or marginal cost."
+    - "States one quality safeguard and stop/continue decision for an AI trial, plus the roles responsible for shipping and judging it."

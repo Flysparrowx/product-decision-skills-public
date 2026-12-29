@@ -56,6 +56,8 @@ cases:
     - evals/cases/creator-operations-staffing.yaml
     - evals/cases/creator-operations-model-compare.yaml
     - evals/cases/strategy-evidence-recurrence.yaml
+    - evals/cases/company-archive-decision-intake.yaml
+    - evals/cases/first-cpo-creator-operations.yaml
   defaults:
     timeout_seconds: 300
     max_turns: 6
